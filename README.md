@@ -18,7 +18,7 @@ Abrí `index.html` en el navegador (no necesita instalación).
 - `js/home.js`, `categoria.js`, `producto.js`, `combo.js`: lógica de cada página.
 
 ## Para cambiar
-- **Número de WhatsApp**: `MC.STORE.whatsapp` en `js/data.js` (ahora es un placeholder).
+- **Número de WhatsApp**: `MC.STORE.whatsapp` en `js/data.js` (+54 9 3491 50-0922).
 - **Logo**: reemplazá `assets/logo-monkey.png` (ideal un SVG).
 - **Temporada**: `data-season="base" | "navidad" | "anio-nuevo"` en `<html>`; el footer tiene un selector para previsualizar.
 - **Fotos**: fotos de stock de Unsplash (licencia libre, uso comercial permitido) servidas desde su CDN, definidas con `photo`/`gallery` en `js/data.js`. Si una no carga, aparece un placeholder ilustrado. Reemplazarlas por fotos propias antes de publicar (en Woo: imagen destacada y galería).

@@ -16,7 +16,7 @@ window.MC = window.MC || {};
 MC.STORE = {
   name: "Monkey Cotillón",
   address: "Av. Mayo 450, Ceres, Santa Fe",
-  whatsapp: "5493491000000", // TODO: reemplazar por el número real (formato internacional sin +)
+  whatsapp: "5493491500922", // +54 9 3491 50-0922 (formato internacional sin + ni espacios)
   instagram: "monkey_cotillon",
   freeShippingFrom: 60000,    // monto para envío gratis
   transferDiscount: 0.10,     // 10% off pagando por transferencia o efectivo
