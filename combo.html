@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es-AR" data-season="navidad">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Armá tu combo | Monkey Cotillón</title>
+  <meta name="description" content="Armá tu combo de cotillón paso a paso: elegí temática, invitados y productos.">
+  <link rel="icon" href="assets/logo-monkey.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,100..150,400..900;1,100..150,400..900&family=Instrument+Sans:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<!-- En Woo: producto "compuesto" (WooCommerce Composite Products / Product Bundles)
+     o página Elementor con este armador conectado a la Store API -->
+<body data-page="combo">
+  <div id="mc-header-slot"></div>
+
+  <main id="main">
+    <section class="mc-cat-hero">
+      <div class="mc-container">
+        <nav class="mc-crumbs" aria-label="Migas de pan" style="padding-top:0;margin-bottom:16px">
+          <ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Armá tu combo</li></ol>
+        </nav>
+        <div class="mc-cat-hero__box mc-confetti-bg">
+          <div>
+            <h1>Armá tu combo</h1>
+            <p>En 3 pasos tenés la fiesta resuelta. Con 4 productos o más, te regalamos un <strong>10% de descuento</strong>.</p>
+          </div>
+          <svg class="mc-mono" viewBox="0 0 200 220" aria-hidden="true" focusable="false"><use href="#mc-mono"/><use class="mc-mono__hat mc-mono__hat--navidad" href="#mc-hat-navidad"/><use class="mc-mono__hat mc-mono__hat--anio-nuevo" href="#mc-hat-anio-nuevo"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="mc-container mc-builder">
+      <div>
+        <ol class="mc-stepper" style="padding:0;list-style:none" aria-label="Pasos">
+          <li><button type="button" data-goto="1"><span>Temática</span></button></li>
+          <li><button type="button" data-goto="2"><span>Invitados</span></button></li>
+          <li><button type="button" data-goto="3"><span>Productos</span></button></li>
+        </ol>
+
+        <form id="builder" novalidate>
+          <!-- PASO 1 -->
+          <section class="mc-panel" data-step="1" aria-labelledby="s1-title">
+            <h2 id="s1-title" tabindex="-1">¿Qué temática te gusta?</h2>
+            <p>Elegí el estilo de tu fiesta. Todo el combo viene combinado.</p>
+            <div class="mc-themes" id="themes" role="radiogroup" aria-labelledby="s1-title"></div>
+          </section>
+
+          <!-- PASO 2 -->
+          <section class="mc-panel" data-step="2" aria-labelledby="s2-title" hidden>
+            <h2 id="s2-title" tabindex="-1">¿Cuántos invitados son?</h2>
+            <p>Calculamos las cantidades por vos.</p>
+            <div class="mc-guest-big" role="radiogroup" aria-labelledby="s2-title">
+              <div><input type="radio" id="g10" name="guests" value="10" checked><label for="g10"><strong>10</strong>invitados</label></div>
+              <div><input type="radio" id="g20" name="guests" value="20"><label for="g20"><strong>20</strong>invitados</label></div>
+              <div><input type="radio" id="g30" name="guests" value="30"><label for="g30"><strong>30</strong>invitados</label></div>
+            </div>
+          </section>
+
+          <!-- PASO 3 -->
+          <section class="mc-panel" data-step="3" aria-labelledby="s3-title" hidden>
+            <h2 id="s3-title" tabindex="-1">Elegí los productos</h2>
+            <p>Sumá o sacá lo que quieras. Los precios ya están calculados para <strong data-guests>10</strong> invitados.</p>
+            <ul class="mc-pick" id="pick"></ul>
+          </section>
+
+          <div class="mc-builder__nav">
+            <button class="mc-btn mc-btn--ghost" type="button" id="prev">← Atrás</button>
+            <button class="mc-btn" type="button" id="next">Siguiente →</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Resumen -->
+      <aside class="mc-summary" aria-labelledby="sum-title">
+        <h2 id="sum-title">Tu combo</h2>
+        <dl>
+          <dt>Temática</dt><dd id="sum-theme">—</dd>
+          <dt>Invitados</dt><dd id="sum-guests">10</dd>
+        </dl>
+        <ul class="mc-summary__items" id="sum-items"></ul>
+        <p class="mc-summary__disc" id="sum-disc" aria-live="polite"></p>
+        <div class="mc-totals"><span>Total</span><strong id="sum-total" aria-live="polite">$0</strong></div>
+        <p class="mc-totals__note" id="sum-per"></p>
+        <button class="mc-btn mc-btn--block" type="button" id="sum-add" disabled>Agregar combo al carrito</button>
+        <a class="mc-btn mc-btn--wa mc-btn--block" id="sum-wa" href="#" target="_blank" rel="noopener" style="margin-top:10px"><svg aria-hidden="true"><use href="#i-wa"/></svg> Pedir por WhatsApp</a>
+      </aside>
+    </div>
+  </main>
+
+  <div id="mc-footer-slot"></div>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/combo.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es-AR" data-season="navidad">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Producto | Monkey Cotillón</title>
+  <link rel="icon" href="assets/logo-monkey.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,100..150,400..900;1,100..150,400..900&family=Instrument+Sans:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<!-- Equivale a single-product.php / Elementor "Producto individual" -->
+<body data-page="producto">
+  <div id="mc-header-slot"></div>
+
+  <main id="main">
+    <div class="mc-container">
+      <nav class="mc-crumbs" aria-label="Migas de pan"><ol id="crumbs"></ol></nav>
+
+      <div class="mc-pdp">
+        <!-- Galería (Woo: product-image) -->
+        <div class="mc-gallery">
+          <div class="mc-gallery__main" id="g-main"></div>
+          <div class="mc-gallery__thumbs" id="g-thumbs" role="group" aria-label="Fotos del producto"></div>
+        </div>
+
+        <!-- Resumen (Woo: summary entry-summary) -->
+        <div class="mc-pdp__info">
+          <p class="mc-eyebrow" id="p-cat"></p>
+          <h1 id="p-title"></h1>
+          <p class="mc-pdp__rating" id="p-rating"></p>
+          <p class="mc-pdp__price" id="p-price" aria-live="polite"></p>
+          <p class="mc-pdp__transfer" id="p-transfer"></p>
+
+          <form id="buy-form">
+            <div id="p-variants"></div>
+            <div class="mc-pdp__buy">
+              <div class="mc-qty" role="group" aria-label="Cantidad">
+                <button type="button" data-q="-1" aria-label="Restar uno">−</button>
+                <input type="number" id="p-qty" value="1" min="1" max="99" aria-label="Cantidad">
+                <button type="button" data-q="1" aria-label="Sumar uno">+</button>
+              </div>
+              <button class="mc-btn" type="submit" id="p-add"><svg aria-hidden="true"><use href="#i-bag"/></svg> Agregar al carrito</button>
+              <a class="mc-btn mc-btn--wa" id="p-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Consultar por WhatsApp</a>
+            </div>
+          </form>
+
+          <ul class="mc-pdp__perks">
+            <li><svg aria-hidden="true"><use href="#i-store"/></svg><span><strong>Retiro gratis</strong> en Av. Mayo 450, Ceres (L a V, 8:30 a 12:30 y 16:30 a 20:30)</span></li>
+            <li><svg aria-hidden="true"><use href="#i-truck"/></svg><span><strong>Envío gratis</strong> en la zona desde $60.000</span></li>
+            <li><svg aria-hidden="true"><use href="#i-card"/></svg><span>Mercado Pago, transferencia o efectivo en el local</span></li>
+          </ul>
+
+          <section class="mc-ideal" aria-labelledby="ideal-title">
+            <h2 id="ideal-title">Ideal para:</h2>
+            <ul id="p-ideal"></ul>
+          </section>
+
+          <div class="mc-desc">
+            <details open>
+              <summary>Descripción</summary>
+              <p id="p-desc"></p>
+            </details>
+            <details>
+              <summary>Envíos y retiros</summary>
+              <ul>
+                <li>Retiro en el local sin costo: te avisamos por WhatsApp cuando esté listo.</li>
+                <li>Envíos en Ceres y localidades cercanas en 24/48 h hábiles.</li>
+                <li>Globos con helio: solo retiro en el local el mismo día.</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Completá tu fiesta (Woo: related / cross-sells) -->
+    <section class="mc-section mc-section--related" aria-labelledby="rel-title" style="padding-top:24px">
+      <div class="mc-container mc-carousel" id="related">
+        <div class="mc-section__head">
+          <div>
+            <p class="mc-eyebrow">Sumale lo que falta</p>
+            <h2 class="mc-title" id="rel-title"><span class="mc-brush">Completá tu fiesta</span></h2>
+          </div>
+          <div class="mc-carousel__nav">
+            <button type="button" data-prev aria-label="Anteriores"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+            <button type="button" data-next aria-label="Siguientes"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+        </div>
+        <div class="mc-carousel__track" id="rel-track" tabindex="0" role="region" aria-label="Productos relacionados"></div>
+      </div>
+    </section>
+
+    <!-- Barra de compra fija en mobile -->
+    <div class="mc-sticky-buy" id="sticky-buy" aria-hidden="true">
+      <span class="mc-price" id="sticky-price"></span>
+      <button class="mc-btn mc-btn--sm" type="button" id="sticky-add" tabindex="-1">Agregar</button>
+    </div>
+  </main>
+
+  <div id="mc-footer-slot"></div>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/producto.js"></script>
+</body>
+</html>

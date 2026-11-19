@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es-AR" data-season="navidad">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monkey Cotillón | Cotillón, repostería y deco en Ceres</title>
+  <meta name="description" content="Cotillón, repostería, globos, disfraces y decoración en Ceres, Santa Fe. Armá tu fiesta online y retirá gratis en Av. Mayo 450.">
+  <meta name="theme-color" content="#F47B20">
+  <link rel="icon" href="assets/logo-monkey.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,100..150,400..900;1,100..150,400..900&family=Instrument+Sans:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+
+  <!-- Topbar + Header: se inyectan desde js/main.js (Elementor › Theme Builder › Header) -->
+  <div id="mc-header-slot"></div>
+
+  <main id="main">
+
+    <!-- ===================================================================
+         SECCIÓN 3 · HERO DE TEMPORADA
+         Contenido por temporada en js/home.js (SEASON_HERO)
+         =================================================================== -->
+    <section class="mc-hero mc-confetti-bg" aria-labelledby="hero-title">
+      <div class="mc-balloons" aria-hidden="true" data-party></div>
+      <div class="mc-container mc-hero__grid">
+        <div class="mc-hero__copy">
+          <p class="mc-hero__eyebrow"><i aria-hidden="true"></i><span data-hero="eyebrow">Colección Navidad 2026</span></p>
+          <h1 class="mc-hero__title" id="hero-title" data-hero="title">Armá tu <em>Navidad</em> más linda</h1>
+          <p class="mc-hero__sub" data-hero="sub">Árboles, esferas, luces y todo para la mesa de las fiestas. Retirá gratis en el local o te lo llevamos a casa.</p>
+          <div class="mc-hero__ctas">
+            <a class="mc-btn" href="categoria.html?ocasion=navidad" data-hero="cta">Ver colección</a>
+            <a class="mc-btn mc-btn--ghost" href="combo.html">Armá tu combo 🎁</a>
+          </div>
+          <ul class="mc-hero__trust">
+            <li><svg aria-hidden="true"><use href="#i-store"/></svg>Retiro gratis</li>
+            <li><svg aria-hidden="true"><use href="#i-truck"/></svg>Envíos a toda la zona</li>
+            <li><svg aria-hidden="true"><use href="#i-card"/></svg>10% off transferencia</li>
+          </ul>
+        </div>
+        <div class="mc-hero__art" aria-hidden="true">
+          <div class="mc-hero__blob"></div>
+          <div class="mc-hero__mono">
+            <svg class="mc-mono" viewBox="0 0 200 220" focusable="false"><use href="#mc-mono"/><use class="mc-mono__hat mc-mono__hat--navidad" href="#mc-hat-navidad"/><use class="mc-mono__hat mc-mono__hat--anio-nuevo" href="#mc-hat-anio-nuevo"/></svg>
+          </div>
+          <div class="mc-hero__sticker mc-hero__sticker--a"><strong data-hero="stickA">-15%</strong>en árboles</div>
+          <div class="mc-hero__sticker mc-hero__sticker--b"><strong>+500</strong>fiestas armadas</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 4 · ¿QUÉ FESTEJÁS?
+         =================================================================== -->
+    <section class="mc-section mc-section--occasions" aria-labelledby="occ-title" style="padding-top:24px">
+      <div class="mc-container">
+        <div class="mc-section__head mc-reveal">
+          <div>
+            <p class="mc-eyebrow">Elegí por ocasión</p>
+            <h2 class="mc-title" id="occ-title"><span class="mc-brush">¿Qué festejás?</span></h2>
+          </div>
+          <p>Te armamos la fiesta según el motivo: entrá y encontrá todo junto.</p>
+        </div>
+        <ul class="mc-occasions" id="occasions"></ul>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 5 · CATEGORÍAS PRINCIPALES
+         =================================================================== -->
+    <section class="mc-section mc-section--categories" aria-labelledby="cat-title">
+      <div class="mc-container">
+        <div class="mc-section__head mc-reveal">
+          <div>
+            <p class="mc-eyebrow">Categorías</p>
+            <h2 class="mc-title" id="cat-title">Todo para tu <span class="mc-mark">fiesta</span></h2>
+          </div>
+          <a class="mc-link" href="categoria.html?cat=cotillon">Ver todo el catálogo →</a>
+        </div>
+        <div class="mc-cats" id="cats"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 6 · COMBOS DESTACADOS
+         =================================================================== -->
+    <section class="mc-section mc-section--combos mc-confetti-bg" id="combos" aria-labelledby="combos-title">
+      <div class="mc-container">
+        <div class="mc-section__head mc-reveal">
+          <div>
+            <p class="mc-eyebrow">Kits listos</p>
+            <h2 class="mc-title" id="combos-title"><span class="mc-brush">Combos</span> que te salvan la fiesta</h2>
+          </div>
+          <p>Elegí cuántos invitados son y listo: el precio se actualiza solo.</p>
+        </div>
+        <div class="mc-combos" id="combos-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 7 · MÁS VENDIDOS (carrusel)
+         =================================================================== -->
+    <section class="mc-section mc-section--best" aria-labelledby="best-title">
+      <div class="mc-container mc-carousel" id="best">
+        <div class="mc-section__head mc-reveal">
+          <div>
+            <p class="mc-eyebrow">Los favoritos de Ceres</p>
+            <h2 class="mc-title" id="best-title">Más vendidos</h2>
+          </div>
+          <div class="mc-carousel__nav">
+            <button type="button" data-prev aria-label="Productos anteriores"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+            <button type="button" data-next aria-label="Productos siguientes"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+        </div>
+        <div class="mc-carousel__track" id="best-track" tabindex="0" role="region" aria-label="Carrusel de productos más vendidos"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 8 · BANNER REPOSTERÍA
+         =================================================================== -->
+    <section class="mc-section mc-section--bakery" aria-labelledby="bakery-title" style="padding-top:16px">
+      <div class="mc-container">
+        <div class="mc-banner mc-reveal">
+          <div style="position:relative">
+            <p class="mc-eyebrow" style="color:#fff">Rincón dulce</p>
+            <h2 id="bakery-title">Tortas que se roban la foto</h2>
+            <p>Todo para repostería en un solo lugar, con precios de local y asesoramiento de verdad.</p>
+            <ul class="mc-banner__list">
+              <li>Moldes</li><li>Colorantes</li><li>Toppers</li><li>Velas</li><li>Descartables</li>
+            </ul>
+            <a class="mc-btn" href="categoria.html?cat=reposteria">Ver repostería</a>
+          </div>
+          <div class="mc-banner__art" id="bakery-art"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 9 · CÓMO COMPRAR
+         =================================================================== -->
+    <section class="mc-section mc-section--how" id="como-comprar" aria-labelledby="how-title">
+      <div class="mc-container">
+        <div class="mc-section__head mc-reveal" style="justify-content:center;text-align:center">
+          <div>
+            <p class="mc-eyebrow">Así de fácil</p>
+            <h2 class="mc-title" id="how-title">Cómo comprar en <span class="mc-brush">3 pasos</span></h2>
+          </div>
+        </div>
+        <ol class="mc-steps" style="padding:0;list-style:none">
+          <li class="mc-step mc-reveal">
+            <div class="mc-step__icon" style="background:color-mix(in srgb, var(--mc-accent-1) 18%, transparent)" aria-hidden="true">🛒</div>
+            <h3>Elegís</h3>
+            <p>Navegá por ocasión o categoría, o armá tu combo con la cantidad de invitados.</p>
+          </li>
+          <li class="mc-step mc-reveal">
+            <div class="mc-step__icon" style="background:color-mix(in srgb, var(--mc-accent-2) 18%, transparent)" aria-hidden="true">💳</div>
+            <h3>Pagás</h3>
+            <p>Como te quede más cómodo. Con transferencia o efectivo tenés 10% off.</p>
+            <ul class="mc-step__pays"><li>Mercado Pago</li><li>Transferencia</li><li>Efectivo en el local</li></ul>
+          </li>
+          <li class="mc-step mc-reveal">
+            <div class="mc-step__icon" style="background:color-mix(in srgb, var(--mc-accent-3) 18%, transparent)" aria-hidden="true">🎁</div>
+            <h3>Retirás o te lo enviamos</h3>
+            <p>Retiro gratis en Av. Mayo 450, Ceres, o envío a domicilio en toda la zona.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 10 · CLIENTES CREANDO (galería Instagram)
+         En WP: widget de feed de Instagram (p. ej. Smash Balloon)
+         =================================================================== -->
+    <section class="mc-section mc-section--ig" aria-labelledby="ig-title">
+      <div class="mc-container">
+        <div class="mc-section__head mc-reveal">
+          <div>
+            <p class="mc-eyebrow">#FiestaMonkey</p>
+            <h2 class="mc-title" id="ig-title"><span class="mc-brush">Clientes creando</span></h2>
+          </div>
+          <a class="mc-btn mc-btn--dark" href="https://instagram.com/monkey_cotillon" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg> Seguinos en @monkey_cotillon</a>
+        </div>
+        <div class="mc-ig" id="ig"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 11 · NEWSLETTER
+         =================================================================== -->
+    <section class="mc-section mc-section--newsletter" aria-labelledby="news-title" style="padding-top:16px">
+      <div class="mc-container">
+        <div class="mc-news mc-reveal">
+          <div>
+            <h2 id="news-title">10% off en tu primera compra</h2>
+            <p>Sumate y recibí ideas para fiestas, lanzamientos de temporada y el cupón <span class="mc-news__code">MONO10</span>.</p>
+          </div>
+          <form class="mc-news__form" id="news-form" novalidate>
+            <label class="mc-sr" for="news-email">Tu email</label>
+            <input class="mc-input" id="news-email" type="email" name="email" placeholder="tuemail@ejemplo.com" autocomplete="email" required aria-describedby="news-msg">
+            <button class="mc-btn mc-btn--dark" type="submit">Quiero mi descuento</button>
+            <p class="mc-news__msg" id="news-msg" role="status" aria-live="polite"></p>
+          </form>
+          <svg class="mc-mono mc-news__mono" viewBox="0 0 200 220" aria-hidden="true" focusable="false"><use href="#mc-mono"/></svg>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer + WhatsApp + carrito: se inyectan desde js/main.js -->
+  <div id="mc-footer-slot"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
